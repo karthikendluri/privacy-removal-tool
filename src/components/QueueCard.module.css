@@ -1,0 +1,43 @@
+.card { background: var(--surface); border: 2px solid var(--blue); border-radius: var(--radius-lg); overflow: hidden; margin-bottom: 1rem; }
+.top { padding: 16px 18px 14px; }
+.meta { margin-bottom: 4px; }
+.counter { font-size: 12px; color: var(--text2); }
+.nameRow { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.name { font-size: 20px; font-weight: 700; color: var(--text); }
+.pills { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+.pill { font-size: 11px; padding: 2px 9px; border-radius: 99px; font-weight: 600; }
+.pillEasy { background: var(--green-bg); color: var(--green-text); }
+.pillMed { background: var(--yellow-bg); color: var(--yellow-text); }
+.pillHard { background: var(--red-bg); color: var(--red-text); }
+.pillGray { background: var(--surface2); color: var(--text2); }
+
+.actions { display: flex; flex-direction: column; gap: 8px; }
+.actionBtn { display: flex; align-items: center; gap: 12px; padding: 11px 13px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); cursor: pointer; text-align: left; transition: background 0.15s, border-color 0.15s; width: 100%; }
+.actionBtn:hover { background: var(--surface2); border-color: var(--border2); }
+.actionBtn.actionFired { background: var(--green-bg); border-color: #bbf7d0; }
+.actionIcon { width: 34px; height: 34px; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.icon_blue { background: var(--blue-bg); color: var(--blue-text); }
+.icon_gray { background: var(--surface2); color: var(--text2); }
+.icon_green { background: var(--green-bg); color: var(--green-text); }
+.actionText { flex: 1; }
+.actionLabel { font-size: 13px; font-weight: 600; color: var(--text); }
+.actionFired .actionLabel { color: var(--green-text); }
+.actionSub { font-size: 11px; color: var(--text2); margin-top: 1px; word-break: break-all; }
+
+.steps { background: var(--surface2); padding: 12px 18px; border-top: 1px solid var(--border); }
+.stepsLabel { font-size: 11px; font-weight: 600; color: var(--text2); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+.step { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 6px; }
+.step:last-child { margin-bottom: 0; }
+.dot { width: 20px; height: 20px; border-radius: 50%; background: var(--surface); border: 1px solid var(--border2); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; color: var(--text2); flex-shrink: 0; margin-top: 1px; }
+.stepText { font-size: 13px; color: var(--text2); line-height: 1.5; }
+
+.emailSection { padding: 12px 18px 14px; border-top: 1px solid var(--border); }
+.emailLabel { font-size: 12px; font-weight: 600; color: var(--text2); margin-bottom: 7px; }
+.emailPre { background: var(--surface2); border-radius: var(--radius); padding: 11px; font-size: 12px; font-family: 'Courier New', monospace; color: var(--text); white-space: pre-wrap; line-height: 1.6; border: 1px solid var(--border); }
+.tip { background: var(--yellow-bg); border-radius: var(--radius); padding: 8px 12px; font-size: 12px; color: var(--yellow-text); margin-top: 10px; line-height: 1.5; }
+
+.nav { display: flex; gap: 8px; padding: 12px 18px; border-top: 1px solid var(--border); }
+.skipBtn { flex: 1; padding: 10px; font-size: 13px; border-radius: var(--radius); border: 1px solid var(--border2); background: transparent; color: var(--text2); cursor: pointer; transition: background 0.15s; }
+.skipBtn:hover { background: var(--surface2); }
+.doneBtn { flex: 2; padding: 10px; font-size: 13px; font-weight: 600; border-radius: var(--radius); border: none; background: var(--green); color: #fff; cursor: pointer; transition: opacity 0.15s; }
+.doneBtn:hover { opacity: 0.9; }
